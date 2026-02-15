@@ -1,20 +1,20 @@
 ﻿@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Spectral:wght@500;600;700&display=swap");
 
 :root {
-  --bg: #f2efe8;
-  --surface: #fffdf8;
-  --surface-soft: #f6f1e8;
-  --ink: #202631;
-  --muted: #546071;
-  --brand: #0f6c78;
-  --brand-deep: #0b4d56;
-  --accent: #bd6a2d;
-  --line: #d6c9b7;
+  --bg: #f6f6f6;
+  --surface: #ffffff;
+  --surface-soft: #f1f1f1;
+  --ink: #222222;
+  --muted: #555555;
+  --brand: #1d5f9a;
+  --brand-deep: #164770;
+  --accent: #8a5b1a;
+  --line: #cfcfcf;
   --good: #1d7a4f;
-  --shadow: 0 14px 34px rgba(22, 28, 36, 0.12);
-  --radius-lg: 20px;
-  --radius-md: 14px;
-  --radius-sm: 10px;
+  --shadow: none;
+  --radius-lg: 0;
+  --radius-md: 0;
+  --radius-sm: 0;
   --space-xs: 0.4rem;
   --space-sm: 0.75rem;
   --space-md: 1.1rem;
@@ -34,12 +34,9 @@ body {
 }
 
 body {
-  font-family: "Space Grotesk", "Segoe UI", sans-serif;
+  font-family: "Segoe UI", Arial, sans-serif;
   color: var(--ink);
-  background:
-    radial-gradient(circle at 12% 15%, rgba(15, 108, 120, 0.12), transparent 40%),
-    radial-gradient(circle at 88% 12%, rgba(189, 106, 45, 0.14), transparent 42%),
-    var(--bg);
+  background: var(--bg);
   line-height: 1.6;
 }
 
@@ -50,16 +47,12 @@ a {
 img {
   width: 100%;
   display: block;
-  border-radius: var(--radius-md);
+  border-radius: 0;
 }
 
 .site-header {
-  position: sticky;
-  top: 0;
-  z-index: 10;
-  background: rgba(255, 253, 248, 0.94);
+  background: #ffffff;
   border-bottom: 1px solid var(--line);
-  backdrop-filter: blur(8px);
 }
 
 .header-inner {
@@ -73,17 +66,17 @@ img {
 }
 
 .brand {
-  font-family: "Spectral", Georgia, serif;
+  font-family: Georgia, "Times New Roman", serif;
   font-size: 1.2rem;
-  letter-spacing: 0.02em;
+  letter-spacing: 0;
   color: var(--brand-deep);
 }
 
 .brand small {
   display: block;
-  font-family: "Space Grotesk", "Segoe UI", sans-serif;
+  font-family: "Segoe UI", Arial, sans-serif;
   font-size: 0.78rem;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.03em;
   text-transform: uppercase;
   color: var(--muted);
 }
@@ -102,17 +95,16 @@ img {
 .site-nav a {
   text-decoration: none;
   padding: 0.5rem 0.8rem;
-  border-radius: 999px;
+  border-radius: 0;
   font-weight: 500;
   color: var(--brand-deep);
-  transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+  transition: background 0.2s ease, color 0.2s ease;
 }
 
 .site-nav a:hover,
 .site-nav a:focus-visible {
   background: var(--brand);
   color: #ffffff;
-  transform: translateY(-1px);
 }
 
 .site-nav a.active {
@@ -142,7 +134,7 @@ main {
 h1,
 h2,
 h3 {
-  font-family: "Spectral", Georgia, serif;
+  font-family: Georgia, "Times New Roman", serif;
   line-height: 1.2;
   margin-top: 0;
 }
@@ -169,7 +161,7 @@ h3 {
 }
 
 .hero {
-  background: linear-gradient(140deg, rgba(15, 108, 120, 0.08), rgba(189, 106, 45, 0.08));
+  background: var(--surface);
   border: 1px solid var(--line);
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow);
@@ -196,7 +188,7 @@ h3 {
 button,
 input[type="submit"] {
   border: 1px solid transparent;
-  border-radius: 999px;
+  border-radius: 0;
   background: var(--brand);
   color: #ffffff;
   padding: 0.65rem 1.1rem;
@@ -204,7 +196,7 @@ input[type="submit"] {
   font-weight: 600;
   text-decoration: none;
   cursor: pointer;
-  transition: background 0.2s ease, transform 0.2s ease;
+  transition: background 0.2s ease;
 }
 
 .button.secondary {
@@ -220,7 +212,6 @@ input[type="submit"]:hover,
 button:focus-visible,
 input[type="submit"]:focus-visible {
   background: var(--brand-deep);
-  transform: translateY(-1px);
 }
 
 .button.secondary:hover,
@@ -240,7 +231,7 @@ input[type="submit"]:focus-visible {
   border: 1px solid var(--line);
   border-radius: var(--radius-md);
   padding: var(--space-lg);
-  box-shadow: 0 8px 20px rgba(12, 19, 27, 0.07);
+  box-shadow: none;
 }
 
 .card p:last-child,
